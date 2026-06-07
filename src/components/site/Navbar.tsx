@@ -1,0 +1,99 @@
+import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+
+const links = [
+  { label: "About", href: "#about" },
+  { label: "Services", href: "#services" },
+  { label: "Products", href: "#products" },
+  { label: "Team", href: "#team" },
+  { label: "Contact", href: "#contact" },
+];
+
+export function Navbar() {
+  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  return (
+    <header
+      className={cn(
+        "fixed inset-x-0 top-0 z-50 border-b transition-all duration-300",
+        scrolled
+          ? "border-border bg-background/80 backdrop-blur-xl"
+          : "border-transparent bg-background/0",
+      )}
+    >
+      <nav
+        className={cn(
+          "container-x flex items-center justify-between transition-all duration-300",
+          scrolled ? "h-14" : "h-20",
+        )}
+      >
+        <a href="#top" className="flex items-center gap-2.5">
+          <span className="grid h-8 w-8 place-items-center rounded-md bg-primary text-primary-foreground text-sm font-bold tracking-tight">
+            A
+          </span>
+          <span className="text-sm font-semibold tracking-tight">Aayu Technologies</span>
+        </a>
+
+        <div className="hidden items-center gap-8 md:flex">
+          {links.map((l) => (
+            <a
+              key={l.href}
+              href={l.href}
+              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+            >
+              {l.label}
+            </a>
+          ))}
+        </div>
+
+        <div className="hidden md:block">
+          <Button asChild size="sm" className="rounded-md">
+            <a href="#contact">Book a Consultation</a>
+          </Button>
+        </div>
+
+        <button
+          className="md:hidden -mr-2 grid h-10 w-10 place-items-center"
+          onClick={() => setOpen((v) => !v)}
+          aria-label="Toggle menu"
+        >
+          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+        </button>
+      </nav>
+
+      {/* Mobile slide-over */}
+      <div
+        className={cn(
+          "md:hidden overflow-hidden border-t border-border bg-background transition-[max-height] duration-300",
+          open ? "max-h-96" : "max-h-0 border-t-transparent",
+        )}
+      >
+        <div className="container-x flex flex-col gap-1 py-4">
+          {links.map((l) => (
+            <a
+              key={l.href}
+              href={l.href}
+              onClick={() => setOpen(false)}
+              className="rounded-md px-2 py-3 text-base font-medium text-foreground/90 hover:bg-surface"
+            >
+              {l.label}
+            </a>
+          ))}
+          <Button asChild className="mt-2 rounded-md" onClick={() => setOpen(false)}>
+            <a href="#contact">Book a Consultation</a>
+          </Button>
+        </div>
+      </div>
+    </header>
+  );
+}

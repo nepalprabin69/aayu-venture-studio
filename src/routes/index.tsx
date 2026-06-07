@@ -1,29 +1,69 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Toaster } from "@/components/ui/sonner";
+import { Navbar } from "@/components/site/Navbar";
+import { Hero } from "@/components/site/Hero";
+import { FlagshipProduct } from "@/components/site/FlagshipProduct";
+import { Services } from "@/components/site/Services";
+import { Products } from "@/components/site/Products";
+import { WhyAayu } from "@/components/site/WhyAayu";
+import { About } from "@/components/site/About";
+import { Team } from "@/components/site/Team";
+import { Process } from "@/components/site/Process";
+import { FinalCTA } from "@/components/site/FinalCTA";
+import { Contact } from "@/components/site/Contact";
+import { Footer } from "@/components/site/Footer";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      {
+        title:
+          "Aayu Technologies | Enterprise Software, Healthcare Platforms & Cloud Infrastructure",
+      },
+      {
+        name: "description",
+        content:
+          "Aayu Technologies builds enterprise-grade healthcare platforms, cloud infrastructure, SaaS products, automation systems, and digital ventures designed to scale globally.",
+      },
+      {
+        name: "keywords",
+        content:
+          "enterprise software, healthcare software, hospital management system, cloud infrastructure, SaaS development, AI automation, technology company Nepal, enterprise technology, software engineering, digital transformation",
+      },
+      {
+        property: "og:title",
+        content: "Aayu Technologies | Engineering Systems That Scale Globally",
+      },
+      {
+        property: "og:description",
+        content:
+          "Enterprise-grade healthcare platforms, cloud infrastructure, automation, and digital ventures engineered to scale globally.",
+      },
+      { property: "og:url", content: "/" },
     ],
+    links: [{ rel: "canonical", href: "/" }],
   }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      <main>
+        <Hero />
+        <FlagshipProduct />
+        <Services />
+        <Products />
+        <WhyAayu />
+        <About />
+        <Team />
+        <Process />
+        <FinalCTA />
+        <Contact />
+      </main>
+      <Footer />
+      <Toaster />
     </div>
   );
 }
