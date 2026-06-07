@@ -77,19 +77,47 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Aayu Technologies | Enterprise Software, Healthcare Platforms & Cloud Infrastructure" },
+      {
+        name: "description",
+        content:
+          "Aayu Technologies builds enterprise-grade healthcare platforms, cloud infrastructure, SaaS products, automation systems, and digital ventures designed to scale globally.",
+      },
+      { name: "author", content: "Aayu Technologies" },
+      { property: "og:title", content: "Aayu Technologies | Engineering Systems That Scale Globally" },
+      {
+        property: "og:description",
+        content:
+          "Enterprise-grade healthcare platforms, cloud infrastructure, automation, and digital ventures engineered to scale globally.",
+      },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { property: "og:site_name", content: "Aayu Technologies" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
+      },
       {
         rel: "stylesheet",
         href: appCss,
+      },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "Aayu Technologies",
+          url: "https://aayutech.dev",
+          description: "Engineering Systems That Scale Globally",
+          email: "support@aayutech.dev",
+          telephone: "+9779846204804",
+        }),
       },
     ],
   }),
