@@ -1,14 +1,20 @@
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, ChevronDown, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const links = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
-  { label: "Products", href: "#products" },
   { label: "Team", href: "#team" },
   { label: "Contact", href: "#contact" },
+];
+
+const productItems = [
+  { label: "Unified Healthcare Platform", href: "#products" },
+  { label: "Aayu Cloud", href: "https://aayutech.cloud", external: true },
+  { label: "Dynamic QR Sound Box", href: "#products" },
+  { label: "LinkedIn Automation", href: "#products" },
 ];
 
 export function Navbar() {
