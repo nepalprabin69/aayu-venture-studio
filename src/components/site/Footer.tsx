@@ -1,4 +1,5 @@
 import { ExternalLink } from "lucide-react";
+import logoWhite from "@/assets/aayutech-logo-white.png.asset.json";
 
 const nav = [
   { label: "About", href: "#about" },
@@ -22,29 +23,28 @@ const legal = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-background">
+    <footer className="border-t border-white/10 bg-mirage text-white">
       <div className="container-x py-16">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-3">
-            <div className="flex items-center gap-2.5">
-              <span className="grid h-8 w-8 place-items-center rounded-md bg-primary text-primary-foreground text-sm font-bold">
-                A
-              </span>
-              <span className="text-sm font-semibold tracking-tight">Aayu Technologies</span>
-            </div>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
+            <img
+              src={logoWhite.url}
+              alt="AayuTech — Aayu Technologies"
+              className="h-9 w-auto"
+            />
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/60">
               Engineering Systems That Scale Globally.
             </p>
           </div>
 
           <div className="md:col-span-3">
-            <p className="eyebrow">Company</p>
+            <p className="eyebrow text-white/50">Company</p>
             <ul className="mt-4 space-y-3">
               {nav.map((l) => (
                 <li key={l.label}>
                   <a
                     href={l.href}
-                    className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                    className="text-sm text-white/70 transition-colors hover:text-white"
                   >
                     {l.label}
                   </a>
@@ -54,7 +54,7 @@ export function Footer() {
           </div>
 
           <div className="md:col-span-3">
-            <p className="eyebrow">Ventures</p>
+            <p className="eyebrow text-white/50">Ventures</p>
             <ul className="mt-4 space-y-3">
               {ventures.map((l) => (
                 <li key={l.label}>
@@ -63,7 +63,7 @@ export function Footer() {
                     {...(l.external
                       ? { target: "_blank", rel: "noopener noreferrer" }
                       : {})}
-                    className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                    className="inline-flex items-center gap-1.5 text-sm text-white/70 transition-colors hover:text-white"
                   >
                     {l.label}
                     {l.external && <ExternalLink className="h-3 w-3" />}
@@ -74,13 +74,13 @@ export function Footer() {
           </div>
 
           <div className="md:col-span-3">
-            <p className="eyebrow">Legal</p>
+            <p className="eyebrow text-white/50">Legal</p>
             <ul className="mt-4 space-y-3">
               {legal.map((l) => (
                 <li key={l.label}>
                   <a
                     href={l.href}
-                    className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                    className="text-sm text-white/70 transition-colors hover:text-white"
                   >
                     {l.label}
                   </a>
@@ -90,9 +90,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-border pt-8 sm:flex-row sm:items-center">
-          <p className="text-sm text-muted-foreground">© 2026 Aayu Technologies</p>
-          <p className="text-sm text-muted-foreground">aayutech.dev</p>
+        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row sm:items-center">
+          <p className="text-sm text-white/50">© 2026 Aayu Technologies</p>
+          <p className="text-sm text-white/50">aayutech.dev</p>
         </div>
       </div>
     </footer>

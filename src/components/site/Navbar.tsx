@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Menu, X, ChevronDown, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import logo from "@/assets/aayutech-logo.png.asset.json";
 
 const links = [
   { label: "About", href: "#about" },
@@ -43,12 +44,17 @@ export function Navbar() {
           scrolled ? "h-14" : "h-20",
         )}
       >
-        <a href="#top" className="flex items-center gap-2.5">
-          <span className="grid h-8 w-8 place-items-center rounded-md bg-primary text-primary-foreground text-sm font-bold tracking-tight">
-            A
-          </span>
-          <span className="text-sm font-semibold tracking-tight">Aayu Technologies</span>
+        <a href="#top" className="flex items-center" aria-label="Aayu Technologies">
+          <img
+            src={logo.url}
+            alt="AayuTech — Aayu Technologies"
+            className={cn(
+              "w-auto transition-all duration-300",
+              scrolled ? "h-7" : "h-9",
+            )}
+          />
         </a>
+
 
         <div className="hidden items-center gap-8 md:flex">
           <a
@@ -102,11 +108,18 @@ export function Navbar() {
           </a>
         </div>
 
-        <div className="hidden md:block">
+        <div className="hidden items-center gap-3 md:flex">
+          <Button asChild size="sm" variant="outline" className="rounded-md">
+            <a href="https://aayutech.cloud" target="_blank" rel="noopener noreferrer">
+              Visit aayutech.cloud
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </Button>
           <Button asChild size="sm" className="rounded-md">
             <a href="#contact">Book a Consultation</a>
           </Button>
         </div>
+
 
         <button
           className="md:hidden -mr-2 grid h-10 w-10 place-items-center"
@@ -152,9 +165,16 @@ export function Navbar() {
               {p.external && <ExternalLink className="h-3.5 w-3.5" />}
             </a>
           ))}
+          <Button asChild variant="outline" className="mt-2 rounded-md" onClick={() => setOpen(false)}>
+            <a href="https://aayutech.cloud" target="_blank" rel="noopener noreferrer">
+              Visit aayutech.cloud
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </Button>
           <Button asChild className="mt-2 rounded-md" onClick={() => setOpen(false)}>
             <a href="#contact">Book a Consultation</a>
           </Button>
+
         </div>
       </div>
     </header>

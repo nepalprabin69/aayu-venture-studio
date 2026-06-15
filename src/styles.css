@@ -19,6 +19,8 @@
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-mirage: var(--mirage);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
@@ -53,27 +55,29 @@
 :root {
   --radius: 0.75rem;
 
-  /* Light — Swiss monochrome */
-  --background: oklch(1 0 0);            /* #FFFFFF */
-  --surface: oklch(0.979 0.001 247);    /* #F7F8FA */
-  --foreground: oklch(0.205 0 0);       /* #111111 */
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.205 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.205 0 0);
-  --primary: oklch(0.205 0 0);          /* near-black */
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.979 0.001 247);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.979 0.001 247);
-  --muted-foreground: oklch(0.49 0 0);  /* #5A5A5A */
-  --accent: oklch(0.96 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  /* AayuTech official brand system */
+  --background: #FFFFFF;
+  --surface: #F2F4FF;                    /* Blue White */
+  --foreground: #0F172A;                 /* Mirage — primary text */
+  --card: #FFFFFF;
+  --card-foreground: #0F172A;
+  --popover: #FFFFFF;
+  --popover-foreground: #0F172A;
+  --primary: #1E3888;                    /* Hermes Blue */
+  --primary-hover: #17306F;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F2F4FF;
+  --secondary-foreground: #1E3888;
+  --muted: #F2F4FF;
+  --muted-foreground: #475569;           /* secondary text */
+  --accent: #E4E9FF;
+  --accent-foreground: #1E3888;
+  --mirage: #0F172A;                      /* dark sections */
   --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(1 0 0);
-  --border: oklch(0.922 0.003 247);     /* #E5E7EB */
-  --input: oklch(0.922 0.003 247);
-  --ring: oklch(0.205 0 0);
+  --destructive-foreground: #FFFFFF;
+  --border: #E2E6F2;
+  --input: #E2E6F2;
+  --ring: #1E3888;
 
   --chart-1: oklch(0.205 0 0);
   --chart-2: oklch(0.45 0 0);

@@ -12,8 +12,23 @@ const metrics = [
 export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden">
+      <div
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse 80% 50% at 50% -10%, color-mix(in oklab, var(--primary) 14%, transparent), transparent 70%)",
+        }}
+      />
       <div className="grid-pattern pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black,transparent_75%)]" />
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 h-px"
+        style={{
+          background:
+            "linear-gradient(to right, transparent, color-mix(in oklab, var(--primary) 40%, transparent), transparent)",
+        }}
+      />
       <div className="container-x relative flex min-h-screen flex-col justify-center pt-28 pb-16">
+
         <Reveal>
           <span className="eyebrow">Enterprise Technology Ventures</span>
         </Reveal>
