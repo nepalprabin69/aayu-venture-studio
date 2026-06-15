@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Menu, X, ChevronDown, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import logo from "@/assets/aayutech-logo.png.asset.json";
 
 const links = [
   { label: "About", href: "#about" },
