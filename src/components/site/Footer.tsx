@@ -1,9 +1,18 @@
+import { ExternalLink } from "lucide-react";
+
 const nav = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Products", href: "#products" },
   { label: "Team", href: "#team" },
   { label: "Contact", href: "#contact" },
+];
+
+const ventures = [
+  { label: "Unified Healthcare Platform", href: "#products" },
+  { label: "Aayu Cloud", href: "https://aayutech.cloud", external: true },
+  { label: "Dynamic QR Sound Box", href: "#products" },
+  { label: "LinkedIn Automation", href: "#products" },
 ];
 
 const legal = [
