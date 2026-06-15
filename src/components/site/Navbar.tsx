@@ -121,7 +121,7 @@ export function Navbar() {
       <div
         className={cn(
           "md:hidden overflow-hidden border-t border-border bg-background transition-[max-height] duration-300",
-          open ? "max-h-96" : "max-h-0 border-t-transparent",
+          open ? "max-h-[32rem]" : "max-h-0 border-t-transparent",
         )}
       >
         <div className="container-x flex flex-col gap-1 py-4">
@@ -133,6 +133,23 @@ export function Navbar() {
               className="rounded-md px-2 py-3 text-base font-medium text-foreground/90 hover:bg-surface"
             >
               {l.label}
+            </a>
+          ))}
+          <p className="px-2 pt-3 text-xs uppercase tracking-wider text-muted-foreground">
+            Products
+          </p>
+          {productItems.map((p) => (
+            <a
+              key={p.label}
+              href={p.href}
+              {...(p.external
+                ? { target: "_blank", rel: "noopener noreferrer" }
+                : {})}
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-2 rounded-md px-2 py-2.5 text-sm font-medium text-foreground/90 hover:bg-surface"
+            >
+              {p.label}
+              {p.external && <ExternalLink className="h-3.5 w-3.5" />}
             </a>
           ))}
           <Button asChild className="mt-2 rounded-md" onClick={() => setOpen(false)}>
