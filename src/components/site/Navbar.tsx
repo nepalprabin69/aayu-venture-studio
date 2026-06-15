@@ -165,9 +165,16 @@ export function Navbar() {
               {p.external && <ExternalLink className="h-3.5 w-3.5" />}
             </a>
           ))}
+          <Button asChild variant="outline" className="mt-2 rounded-md" onClick={() => setOpen(false)}>
+            <a href="https://aayutech.cloud" target="_blank" rel="noopener noreferrer">
+              Visit aayutech.cloud
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </Button>
           <Button asChild className="mt-2 rounded-md" onClick={() => setOpen(false)}>
             <a href="#contact">Book a Consultation</a>
           </Button>
+
         </div>
       </div>
     </header>
