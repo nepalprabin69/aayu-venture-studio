@@ -117,6 +117,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "Organization",
           name: "Aayu Technologies",
           url: "https://aayutech.dev",
+          logo: logo.url,
           description: "Engineering Systems That Scale Globally",
           email: "support@aayutech.dev",
           telephone: "+9779846204804",
