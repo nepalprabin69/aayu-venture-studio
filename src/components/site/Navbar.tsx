@@ -44,12 +44,17 @@ export function Navbar() {
           scrolled ? "h-14" : "h-20",
         )}
       >
-        <a href="#top" className="flex items-center gap-2.5">
-          <span className="grid h-8 w-8 place-items-center rounded-md bg-primary text-primary-foreground text-sm font-bold tracking-tight">
-            A
-          </span>
-          <span className="text-sm font-semibold tracking-tight">Aayu Technologies</span>
+        <a href="#top" className="flex items-center" aria-label="Aayu Technologies">
+          <img
+            src={logo.url}
+            alt="AayuTech — Aayu Technologies"
+            className={cn(
+              "w-auto transition-all duration-300",
+              scrolled ? "h-7" : "h-9",
+            )}
+          />
         </a>
+
 
         <div className="hidden items-center gap-8 md:flex">
           <a
