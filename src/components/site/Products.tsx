@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ExternalLink } from "lucide-react";
 import { Reveal } from "./Reveal";
 
 const products = [
@@ -15,6 +15,8 @@ const products = [
     category: "Cloud Infrastructure",
     status: "Live",
     desc: "Enterprise cloud infrastructure and hosting services designed for reliability, security, and scalability.",
+    external: "https://aayutech.cloud",
+    externalLabel: "Visit Aayu Cloud",
   },
   {
     no: "03",
@@ -72,13 +74,26 @@ export function Products() {
                 <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">
                   {p.desc}
                 </p>
-                <a
-                  href="#contact"
-                  className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
-                >
-                  Learn More
-                  <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </a>
+                <div className="mt-6 flex flex-wrap items-center gap-3">
+                  <a
+                    href="#contact"
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
+                  >
+                    Learn More
+                    <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </a>
+                  {p.external && (
+                    <a
+                      href={p.external}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-md border border-border px-3.5 py-1.5 text-sm font-medium text-foreground transition-colors hover:border-foreground/40"
+                    >
+                      {p.externalLabel}
+                      <ExternalLink className="h-3.5 w-3.5" />
+                    </a>
+                  )}
+                </div>
               </article>
             </Reveal>
           ))}
