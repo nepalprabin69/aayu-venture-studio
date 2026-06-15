@@ -5,6 +5,7 @@ import { Hero } from "@/components/site/Hero";
 import { FlagshipProduct } from "@/components/site/FlagshipProduct";
 import { Services } from "@/components/site/Services";
 import { Products } from "@/components/site/Products";
+import { AayuCloud } from "@/components/site/AayuCloud";
 import { WhyAayu } from "@/components/site/WhyAayu";
 import { About } from "@/components/site/About";
 import { Team } from "@/components/site/Team";
@@ -55,6 +56,7 @@ function Index() {
         <FlagshipProduct />
         <Services />
         <Products />
+        <AayuCloud />
         <WhyAayu />
         <About />
         <Team />
