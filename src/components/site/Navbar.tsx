@@ -108,11 +108,18 @@ export function Navbar() {
           </a>
         </div>
 
-        <div className="hidden md:block">
+        <div className="hidden items-center gap-3 md:flex">
+          <Button asChild size="sm" variant="outline" className="rounded-md">
+            <a href="https://aayutech.cloud" target="_blank" rel="noopener noreferrer">
+              Visit aayutech.cloud
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </Button>
           <Button asChild size="sm" className="rounded-md">
             <a href="#contact">Book a Consultation</a>
           </Button>
         </div>
+
 
         <button
           className="md:hidden -mr-2 grid h-10 w-10 place-items-center"
