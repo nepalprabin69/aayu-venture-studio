@@ -51,15 +51,55 @@ export function Navbar() {
         </a>
 
         <div className="hidden items-center gap-8 md:flex">
-          {links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-            >
-              {l.label}
-            </a>
-          ))}
+          <a
+            href="#about"
+            className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+          >
+            About
+          </a>
+          <a
+            href="#services"
+            className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+          >
+            Services
+          </a>
+
+          <div className="group relative">
+            <button className="inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground">
+              Products
+              <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
+            </button>
+            <div className="invisible absolute left-1/2 top-full z-50 w-64 -translate-x-1/2 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
+              <div className="rounded-lg border border-border bg-background/95 p-2 shadow-md backdrop-blur-xl">
+                {productItems.map((p) => (
+                  <a
+                    key={p.label}
+                    href={p.href}
+                    {...(p.external
+                      ? { target: "_blank", rel: "noopener noreferrer" }
+                      : {})}
+                    className="flex items-center justify-between gap-2 rounded-md px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-surface hover:text-foreground"
+                  >
+                    {p.label}
+                    {p.external && <ExternalLink className="h-3.5 w-3.5 shrink-0" />}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="#team"
+            className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+          >
+            Team
+          </a>
+          <a
+            href="#contact"
+            className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+          >
+            Contact
+          </a>
         </div>
 
         <div className="hidden md:block">
