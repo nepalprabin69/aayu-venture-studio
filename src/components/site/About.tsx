@@ -1,9 +1,9 @@
 import { Reveal } from "./Reveal";
 
-const stats = [
+export const aboutStats = [
   { value: "4+", label: "Projects" },
   { value: "10+", label: "Team Members" },
-  { value: "3", label: "Products" },
+  { value: "4", label: "Products" },
   { value: "Multiple", label: "Industries" },
 ];
 
@@ -26,7 +26,7 @@ export function About() {
                 <p>Aayu Technologies is more than a software company.</p>
                 <p>
                   We identify industry challenges, build technology solutions, and operate scalable
-                  ventures across healthcare, infrastructure, automation, and enterprise software.
+                  ventures across healthcare, fintech, developer infrastructure, and games.
                 </p>
                 <p>
                   By combining engineering expertise with long-term operational thinking, we create
@@ -39,7 +39,7 @@ export function About() {
           <div className="lg:col-span-5">
             <Reveal delay={0.15}>
               <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-border bg-border">
-                {stats.map((s) => (
+                {aboutStats.map((s) => (
                   <div key={s.label} className="bg-background p-8">
                     <dt className="text-3xl font-semibold tracking-tight">{s.value}</dt>
                     <dd className="mt-2 text-sm text-muted-foreground">{s.label}</dd>

@@ -4,19 +4,19 @@ import {
   Pill,
   FlaskConical,
   BarChart3,
-  Cloud,
+  Receipt,
   ArrowRight,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "./Reveal";
 
 const features = [
-  { icon: Activity, title: "Hospital Management" },
+  { icon: Activity, title: "Patient Management" },
   { icon: ClipboardList, title: "Electronic Medical Records" },
   { icon: Pill, title: "Pharmacy Operations" },
   { icon: FlaskConical, title: "Diagnostics & Laboratory" },
+  { icon: Receipt, title: "Billing" },
   { icon: BarChart3, title: "Analytics & Reporting" },
-  { icon: Cloud, title: "Cloud-Based Infrastructure" },
 ];
 
 function DashboardMock() {
@@ -26,9 +26,10 @@ function DashboardMock() {
         <span className="h-2.5 w-2.5 rounded-full bg-border" />
         <span className="h-2.5 w-2.5 rounded-full bg-border" />
         <span className="h-2.5 w-2.5 rounded-full bg-border" />
-        <span className="ml-3 text-xs text-muted-foreground">unified-health.aayutech.dev</span>
+        <span className="ml-3 text-xs text-muted-foreground">hms.aayutech.dev</span>
       </div>
       <div className="p-5">
+        <p className="mb-3 text-xs text-muted-foreground">Illustrative interface</p>
         <div className="grid grid-cols-3 gap-3">
           {["Admissions", "Occupancy", "Revenue"].map((k, i) => (
             <div key={k} className="rounded-lg border border-border p-3">
@@ -75,20 +76,20 @@ export function FlagshipProduct() {
     <section className="border-t border-border bg-surface">
       <div className="container-x py-24 lg:py-32">
         <Reveal>
-          <span className="eyebrow">Flagship Product · Unified Healthcare Platform</span>
+          <span className="eyebrow">Flagship Product · Hospital Management Software</span>
         </Reveal>
         <div className="mt-8 grid gap-14 lg:grid-cols-2 lg:items-center lg:gap-20">
           <div>
             <Reveal delay={0.05}>
               <h2 className="text-balance text-4xl font-semibold tracking-tight sm:text-5xl">
-                Transforming Healthcare Infrastructure
+                Hospital Management Software Built for Real Hospitals
               </h2>
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                Healthcare software across emerging markets remains fragmented and disconnected.
-                Our Unified Healthcare Platform brings hospitals, pharmacies, diagnostics,
-                operations, and patient management into one intelligent ecosystem.
+                Our Hospital Management Software (HMS) runs day-to-day hospital operations in one
+                system: patient registration and admissions, electronic medical records, pharmacy,
+                diagnostics and laboratory, billing, and reporting.
               </p>
             </Reveal>
             <Reveal delay={0.15}>

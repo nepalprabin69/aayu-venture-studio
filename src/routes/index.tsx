@@ -5,7 +5,7 @@ import { Hero } from "@/components/site/Hero";
 import { FlagshipProduct } from "@/components/site/FlagshipProduct";
 import { Services } from "@/components/site/Services";
 import { Products } from "@/components/site/Products";
-import { AayuCloud } from "@/components/site/AayuCloud";
+import { GlobalDelivery } from "@/components/site/GlobalDelivery";
 import { WhyAayu } from "@/components/site/WhyAayu";
 import { About } from "@/components/site/About";
 import { Team } from "@/components/site/Team";
@@ -19,26 +19,33 @@ export const Route = createFileRoute("/")({
     meta: [
       {
         title:
-          "Aayu Technologies | Enterprise Software, Healthcare Platforms & Cloud Infrastructure",
+          "Aayu Technologies | Hospital Software, Fintech & Engineering Services",
       },
       {
         name: "description",
         content:
-          "Aayu Technologies builds enterprise-grade healthcare platforms, cloud infrastructure, SaaS products, automation systems, and digital ventures designed to scale globally.",
+          "Aayu Technologies builds hospital management software, fintech payment products, delivery infrastructure, and games, and delivers outsourced engineering for international clients.",
       },
       {
         name: "keywords",
         content:
-          "enterprise software, healthcare software, hospital management system, cloud infrastructure, SaaS development, AI automation, technology company Nepal, enterprise technology, software engineering, digital transformation",
+          "hospital management system, HMS, dynamic QR sound box, fintech Nepal, game development, software outsourcing, Nepal software company",
       },
       {
         property: "og:title",
-        content: "Aayu Technologies | Engineering Systems That Scale Globally",
+        content: "Aayu Technologies | Hospital Software, Fintech & Engineering Services",
       },
       {
         property: "og:description",
         content:
-          "Enterprise-grade healthcare platforms, cloud infrastructure, automation, and digital ventures engineered to scale globally.",
+          "Aayu Technologies builds hospital management software, fintech payment products, delivery infrastructure, and games, and delivers outsourced engineering for international clients.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Aayu Technologies | Hospital Software, Fintech & Engineering Services" },
+      {
+        name: "twitter:description",
+        content: "Aayu Technologies builds hospital management software, fintech payment products, delivery infrastructure, and games, and delivers outsourced engineering for international clients.",
       },
       { property: "og:url", content: "/" },
     ],
@@ -56,7 +63,7 @@ function Index() {
         <FlagshipProduct />
         <Services />
         <Products />
-        <AayuCloud />
+        <GlobalDelivery />
         <WhyAayu />
         <About />
         <Team />

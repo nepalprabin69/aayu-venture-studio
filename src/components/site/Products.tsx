@@ -1,36 +1,35 @@
-import { ArrowUpRight, ExternalLink } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { Reveal } from "./Reveal";
 
 const products = [
   {
     no: "01",
-    name: "Unified Healthcare Platform",
+    name: "Hospital Management Software (HMS)",
     category: "Healthcare Technology",
     status: "Live",
-    desc: "A complete digital healthcare ecosystem connecting hospitals, pharmacies, and clinical operations.",
+    desc: "A complete system for hospital operations, from admissions and clinical records to pharmacy, lab and billing.",
   },
   {
     no: "02",
-    name: "Infra as a Service",
-    category: "Cloud Infrastructure",
-    status: "Live",
-    desc: "Enterprise cloud infrastructure and hosting services designed for reliability, security, and scalability.",
-    external: "https://aayutech.cloud",
-    externalLabel: "Visit Aayu Cloud",
-  },
-  {
-    no: "03",
     name: "Dynamic QR Sound Box",
     category: "Fintech Infrastructure",
     status: "Active",
     desc: "Smart payment notification hardware and software ecosystem for modern merchants.",
   },
   {
-    no: "04",
-    name: "LinkedIn Automation Platform",
-    category: "Business Automation",
+    no: "03",
+    name: "Envelope",
+    category: "Developer Infrastructure",
     status: "Active",
-    desc: "AI-powered lead generation and outreach automation platform.",
+    desc: "A self-hostable delivery and routing kernel that sends and routes messages and notifications reliably across channels.",
+  },
+  {
+    no: "04",
+    name: "Game Development",
+    category: "Games",
+    status: "In Development",
+    desc: "Our in-house game studio work: designing and building interactive games.",
   },
 ];
 
@@ -75,24 +74,12 @@ export function Products() {
                   {p.desc}
                 </p>
                 <div className="mt-6 flex flex-wrap items-center gap-3">
-                  <a
-                    href="#contact"
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-foreground"
-                  >
+                  <Button asChild variant="link" className="h-auto gap-1.5 p-0 text-foreground">
+                    <a href="#contact">
                     Learn More
                     <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </a>
-                  {p.external && (
-                    <a
-                      href={p.external}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-md border border-primary px-3.5 py-1.5 text-sm font-medium text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
-                    >
-                      {p.externalLabel}
-                      <ExternalLink className="h-3.5 w-3.5" />
                     </a>
-                  )}
+                  </Button>
                 </div>
               </article>
             </Reveal>

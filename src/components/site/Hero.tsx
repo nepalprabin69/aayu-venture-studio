@@ -2,10 +2,10 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "./Reveal";
 
-const metrics = [
+export const heroMetrics = [
   { value: "4+", label: "Projects Built & Operating" },
   { value: "10+", label: "Team Members" },
-  { value: "3", label: "Active Products" },
+  { value: "4", label: "Active Products" },
   { value: "Global", label: "Scalable Architecture" },
 ];
 
@@ -43,9 +43,8 @@ export function Hero() {
 
         <Reveal delay={0.1}>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            We build enterprise-grade healthcare platforms, cloud infrastructure, automation
-            systems, and digital products that help organizations operate securely, efficiently,
-            and at scale.
+            We build hospital management software, fintech payment products, delivery infrastructure,
+            and games, and we deliver outsourced engineering for international clients.
           </p>
         </Reveal>
 
@@ -65,7 +64,7 @@ export function Hero() {
 
         <Reveal delay={0.2}>
           <dl className="mt-20 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-border bg-border lg:grid-cols-4">
-            {metrics.map((m) => (
+            {heroMetrics.map((m) => (
               <div key={m.label} className="bg-background p-6 lg:p-8">
                 <dt className="text-3xl font-semibold tracking-tight lg:text-4xl">{m.value}</dt>
                 <dd className="mt-2 text-sm text-muted-foreground">{m.label}</dd>

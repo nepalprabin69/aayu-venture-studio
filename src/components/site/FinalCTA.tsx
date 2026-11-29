@@ -14,8 +14,8 @@ export function FinalCTA() {
           </Reveal>
           <Reveal delay={0.05}>
             <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-primary-foreground/70">
-              Whether you're modernizing healthcare infrastructure, launching a SaaS platform,
-              automating operations, or scaling enterprise systems, Aayu Technologies can help turn
+              Whether you're modernizing hospital operations, launching a fintech product,
+              building a game, or outsourcing engineering work, Aayu Technologies can help turn
               ambitious ideas into resilient technology.
             </p>
           </Reveal>

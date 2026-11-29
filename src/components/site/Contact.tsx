@@ -24,11 +24,11 @@ const schema = z.object({
 });
 
 const projectTypes = [
-  "Healthcare Platform",
-  "Cloud Infrastructure",
-  "SaaS Development",
-  "AI & Automation",
-  "Cybersecurity",
+  "Hospital Management Software",
+  "Dynamic QR Sound Box",
+  "Envelope",
+  "Game Development",
+  "Outsourcing / Dedicated Team",
   "Other",
 ];
 
@@ -49,7 +49,7 @@ export function Contact() {
     });
 
     if (!parsed.success) {
-      toast.error(parsed.error.issues[0].message);
+      toast.error(parsed.error.issues[0]?.message ?? "Please check your project details.");
       return;
     }
 

@@ -1,19 +1,19 @@
-import { ExternalLink } from "lucide-react";
 import logoWhite from "@/assets/aayutech-logo-white.png.asset.json";
 
 const nav = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Products", href: "#products" },
+  { label: "Global Delivery", href: "#global-delivery" },
   { label: "Team", href: "#team" },
   { label: "Contact", href: "#contact" },
 ];
 
 const ventures = [
-  { label: "Unified Healthcare Platform", href: "#products" },
-  { label: "Aayu Cloud", href: "https://aayutech.cloud", external: true },
+  { label: "Hospital Management Software", href: "#products" },
   { label: "Dynamic QR Sound Box", href: "#products" },
-  { label: "LinkedIn Automation", href: "#products" },
+  { label: "Envelope", href: "#products" },
+  { label: "Game Development", href: "#products" },
 ];
 
 const legal = [
@@ -60,13 +60,9 @@ export function Footer() {
                 <li key={l.label}>
                   <a
                     href={l.href}
-                    {...(l.external
-                      ? { target: "_blank", rel: "noopener noreferrer" }
-                      : {})}
                     className="inline-flex items-center gap-1.5 text-sm text-white/70 transition-colors hover:text-white"
                   >
                     {l.label}
-                    {l.external && <ExternalLink className="h-3 w-3" />}
                   </a>
                 </li>
               ))}

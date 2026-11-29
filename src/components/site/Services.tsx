@@ -1,4 +1,4 @@
-import { Code2, Cloud, Layers, Cpu, ShieldCheck, PenTool } from "lucide-react";
+import { Code2, Gamepad2, Layers, Cpu, ShieldCheck, PenTool } from "lucide-react";
 import { Reveal } from "./Reveal";
 
 const services = [
@@ -6,11 +6,6 @@ const services = [
     icon: Code2,
     title: "Custom Software Development",
     desc: "Enterprise-grade software engineered for performance, reliability, and growth.",
-  },
-  {
-    icon: Cloud,
-    title: "Cloud Infrastructure",
-    desc: "Scalable infrastructure and cloud environments designed for modern businesses.",
   },
   {
     icon: Layers,
@@ -32,6 +27,11 @@ const services = [
     title: "UI/UX Engineering",
     desc: "Interfaces that balance usability, performance, and elegance.",
   },
+  {
+    icon: Gamepad2,
+    title: "Game Development",
+    desc: "Design and development of interactive games and gamified experiences.",
+  },
 ];
 
 export function Services() {
@@ -49,7 +49,7 @@ export function Services() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
-              From software development to cloud infrastructure, we design systems built for
+              From software development to game development, we design systems built for
               long-term scale.
             </p>
           </Reveal>

@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -35,7 +36,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -78,18 +79,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Aayu Technologies | Enterprise Software, Healthcare Platforms & Cloud Infrastructure" },
+      { title: "Aayu Technologies | Hospital Software, Fintech & Engineering Services" },
       {
         name: "description",
         content:
-          "Aayu Technologies builds enterprise-grade healthcare platforms, cloud infrastructure, SaaS products, automation systems, and digital ventures designed to scale globally.",
+          "Aayu Technologies builds hospital management software, fintech payment products, delivery infrastructure, and games, and delivers outsourced engineering for international clients.",
       },
       { name: "author", content: "Aayu Technologies" },
-      { property: "og:title", content: "Aayu Technologies | Engineering Systems That Scale Globally" },
+      { property: "og:title", content: "Aayu Technologies | Hospital Software, Fintech & Engineering Services" },
       {
         property: "og:description",
         content:
-          "Enterprise-grade healthcare platforms, cloud infrastructure, automation, and digital ventures engineered to scale globally.",
+          "Aayu Technologies builds hospital management software, fintech payment products, delivery infrastructure, and games, and delivers outsourced engineering for international clients.",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Aayu Technologies" },
