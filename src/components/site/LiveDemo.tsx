@@ -3,7 +3,7 @@ import { ArrowRight, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "./Reveal";
 
-const DEMO_URL = "https://demo.aayutech.dev";
+const DEMO_URL = "https://fourleaf.aayutech.dev";
 const LOAD_TIMEOUT_MS = 8000;
 
 export function LiveDemo() {
@@ -41,7 +41,7 @@ export function LiveDemo() {
               <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-border" />
               <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-border" />
               <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-border" />
-              <span className="ml-3 truncate text-xs text-muted-foreground">demo.aayutech.dev</span>
+              <span className="ml-3 truncate text-xs text-muted-foreground">fourleaf.aayutech.dev</span>
             </div>
             <div className="relative aspect-[3/4] w-full sm:aspect-[4/3] lg:aspect-[16/10]">
               {status !== "failed" && (
