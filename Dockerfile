@@ -14,6 +14,7 @@ WORKDIR /app
 
 ENV NODE_ENV=production
 
-COPY --from=build /app/dist ./dist
 
-CMD ["node", "dist/server/index.mjs"]
+COPY --from=build /app/.output ./.output
+
+CMD ["node", ".output/server/index.mjs"]
