@@ -17,16 +17,6 @@ const team = [
     desc: "Architect of HMS backend systems, Azure infrastructure, IoT integrations, and platform engineering.",
   },
   {
-    name: "Anish Mandal",
-    role: "Senior Frontend Engineer",
-    desc: "Responsible for HMS frontend architecture, dashboard systems, and user experience engineering.",
-  },
-  {
-    name: "Sulav Shrestha",
-    role: "IT SysAdmin & Network Security",
-    desc: "Leads infrastructure architecture, cloud systems, network administration, and operational resilience.",
-  },
-  {
     name: "Rishab Ghimire",
     role: "Cybersecurity Specialist",
     desc: "Responsible for security audits, VAPT, network hardening, and cybersecurity operations.",
@@ -56,9 +46,9 @@ export function Team() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
           {team.map((m, i) => (
-            <Reveal key={m.name} delay={(i % 3) * 0.05}>
+            <Reveal key={m.name} delay={(i % 4) * 0.05}>
               <div className="h-full bg-background p-8">
                 <div className="grid h-16 w-16 place-items-center rounded-xl bg-surface text-lg font-semibold tracking-tight text-foreground grayscale">
                   {initials(m.name)}

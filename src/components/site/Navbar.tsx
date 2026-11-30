@@ -7,6 +7,7 @@ import logo from "@/assets/aayutech-logo.png.asset.json";
 const links = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
+  { label: "Live Demo", href: "#demo" },
   { label: "Products", href: "#products" },
   { label: "Global Delivery", href: "#global-delivery" },
   { label: "Team", href: "#team" },
@@ -71,6 +72,12 @@ export function Navbar() {
             className="text-sm text-muted-foreground transition-colors hover:text-foreground"
           >
             Services
+          </a>
+          <a
+            href="#demo"
+            className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+          >
+            Live Demo
           </a>
 
           <div className="group relative">

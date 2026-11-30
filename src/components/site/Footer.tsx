@@ -3,6 +3,7 @@ import logoWhite from "@/assets/aayutech-logo-white.png.asset.json";
 const nav = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
+  { label: "Live Demo", href: "#demo" },
   { label: "Products", href: "#products" },
   { label: "Global Delivery", href: "#global-delivery" },
   { label: "Team", href: "#team" },

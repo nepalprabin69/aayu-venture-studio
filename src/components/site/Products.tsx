@@ -75,8 +75,8 @@ export function Products() {
                 </p>
                 <div className="mt-6 flex flex-wrap items-center gap-3">
                   <Button asChild variant="link" className="h-auto gap-1.5 p-0 text-foreground">
-                    <a href="#contact">
-                    Learn More
+                    <a href={p.no === "01" ? "#demo" : "#contact"}>
+                    {p.no === "01" ? "Try Live Demo" : "Learn More"}
                     <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </a>
                   </Button>

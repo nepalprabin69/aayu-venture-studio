@@ -57,7 +57,7 @@ export function Hero() {
               </a>
             </Button>
             <Button asChild size="lg" variant="outline" className="rounded-md">
-              <a href="#contact">Schedule a Demo</a>
+              <a href="#demo">Try Live Demo</a>
             </Button>
           </div>
         </Reveal>
