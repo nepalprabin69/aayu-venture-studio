@@ -17,4 +17,4 @@ ENV NODE_ENV=production
 
 COPY --from=build /app/.output ./.output
 
-CMD ["node", ".output/server/index.mjs"]
+CMD ["bun", ".output/server/index.mjs"]
